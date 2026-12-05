@@ -8,7 +8,7 @@
   <CustomVCP value="True" />
   <VCPorJogPanel value="0" />
   <JTechON value="0" />
-  <CustomToolChangeMacro value="False" />
+  <CustomToolChangeMacro value="True" />
   <TouchPlateType value="DefineYourOwn" />
   <ATCWritten value="False" />
   <HomingFileType value="Automatic" />
