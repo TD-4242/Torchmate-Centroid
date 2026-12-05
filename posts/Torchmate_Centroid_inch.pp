@@ -33,6 +33,11 @@ begin HEADER
 
 "; [TP_FILENAME]  [DATE] [TIME]"
 "; Tools: [TOOLS_USED]"
++ CNC12 5.40+ draws the :::: lines as Graph Job's Material Size (CNC12 v5.40.05 release notes, p.6-7).
+"(Material Size MinMax for CNC12 V5.40 Graphing and Run Time Graphics)"
+":::: X- = [XMIN], X+ = [XMAX]"
+":::: Y- = [YMIN], Y+ = [YMAX]"
+":::: Z- = [ZMIN], Z+ = [ZMAX]"
 "G20 G17 G40 G49 G80 G90 G94"
 "G54"
 "M25"
